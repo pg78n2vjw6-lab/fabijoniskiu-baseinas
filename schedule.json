@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16 12:44",
+  "updated": "2026-11-23 16:14",
   "schedule": {
     "Pirmadienis": [
       {
@@ -2911,7 +2911,7 @@
           },
           {
             "lane": 4,
-            "value": "NEMUNAS"
+            "value": "KLIENTAI"
           },
           {
             "lane": 5,
@@ -2948,7 +2948,7 @@
           },
           {
             "lane": 4,
-            "value": "NEMUNAS"
+            "value": "KLIENTAI"
           },
           {
             "lane": 5,
@@ -3690,7 +3690,7 @@
           },
           {
             "lane": 4,
-            "value": "NEMUNAS"
+            "value": "KLIENTAI"
           },
           {
             "lane": 5,
@@ -3727,7 +3727,7 @@
           },
           {
             "lane": 4,
-            "value": "NEMUNAS"
+            "value": "KLIENTAI"
           },
           {
             "lane": 5,
@@ -3805,11 +3805,11 @@
           },
           {
             "lane": 5,
-            "value": "Vandensv"
+            "value": "KLIENTAI"
           },
           {
             "lane": 6,
-            "value": "Vandensv"
+            "value": "KLIENTAI"
           },
           {
             "lane": 7,
@@ -4325,19 +4325,19 @@
           },
           {
             "lane": 5,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 6,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 7,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 8,
-            "value": "Vandensvydis"
+            "value": "DELFINAS"
           }
         ]
       },
@@ -4362,19 +4362,19 @@
           },
           {
             "lane": 5,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 6,
-            "value": "Vandensvydis"
+            "value": "DELFINAS"
           },
           {
             "lane": 7,
-            "value": "Vandensvydis"
+            "value": "DELFINAS"
           },
           {
             "lane": 8,
-            "value": "Vandensvydis"
+            "value": "DELFINAS"
           }
         ]
       },
@@ -4473,19 +4473,19 @@
           },
           {
             "lane": 5,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 6,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 7,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           },
           {
             "lane": 8,
-            "value": "Vandensvydis"
+            "value": "KLIENTAI"
           }
         ]
       },
