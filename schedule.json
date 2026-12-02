@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-26 13:33",
+  "updated": "2026-12-02 15:21",
   "schedule": {
     "Pirmadienis": [
       {
@@ -2911,7 +2911,7 @@
           },
           {
             "lane": 4,
-            "value": "KLIENTAI"
+            "value": "NEMUNAS"
           },
           {
             "lane": 5,
@@ -2948,7 +2948,7 @@
           },
           {
             "lane": 4,
-            "value": "KLIENTAI"
+            "value": "NEMUNAS"
           },
           {
             "lane": 5,
@@ -3690,7 +3690,7 @@
           },
           {
             "lane": 4,
-            "value": "KLIENTAI"
+            "value": "NEMUNAS"
           },
           {
             "lane": 5,
@@ -3727,7 +3727,7 @@
           },
           {
             "lane": 4,
-            "value": "KLIENTAI"
+            "value": "NEMUNAS"
           },
           {
             "lane": 5,
@@ -3805,11 +3805,11 @@
           },
           {
             "lane": 5,
-            "value": "KLIENTAI"
+            "value": "Vandensv"
           },
           {
             "lane": 6,
-            "value": "KLIENTAI"
+            "value": "Vandensv"
           },
           {
             "lane": 7,
